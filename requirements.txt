@@ -1,0 +1,7 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic-settings>=2.4
+twilio>=9.3
+google-genai>=1.30
+python-multipart>=0.0.9
+audioop-lts>=0.2.1; python_version >= "3.13"
